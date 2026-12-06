@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,86 +7,417 @@
     <title>Treact Final Project</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header>
+
+<header>
     <nav class="nav">
-<div class="logo">
-    <span class="logo-icon">T</span>
-    Treact
-    </div>
-<div class="nav-links">
-<a href="#about">About</a>
-<a href="#blog">Blog</a>
-<a href="#pricing">Pricing</a>
-<a href="#contact">Contact Us</a>
+        <div class="logo">
+            <span class="logo-icon">T</span>
+            Treact
+        </div>
 
-</div>
-<div class="nav-buttons">
-<a href="#login">Login</a>
-<a href="#signup" class="signup-button">Sign Up</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#blog">Blog</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact Us</a>
+        </div>
 
-</div>
+        <div class="nav-buttons">
+            <a href="#login">Login</a>
+            <a href="#signup" class="signup-button">Sign Up</a>
+        </div>
     </nav>
 </header>
+
 <main>
+
+    <!-- HERO SECTION -->
     <section class="hero">
         <div class="hero-content">
-            <h1>Beautiful React Templates for you.</h1>
-<p>Our templates are easy to setup, understand and customize. Fully modular components with a variety of pages and components.</p>
-<form class="hero-form">
-    <input type="email" placeholder="Your E-mail Address">
-    <button type="submit">Get Started</button>
-</form>
+            <h1>Beautiful React Templates for You.</h1>
+
+            <p>
+                Our templates are easy to setup, understand and customize.
+                Fully modular components with a variety of pages and components.
+            </p>
+
+            <form class="hero-form" action="#" method="get">
+                <input type="email" placeholder="Your E-mail Address" required>
+                <button type="submit">Get Started</button>
+            </form>
         </div>
+
         <div class="hero-image">
             <img src="images/hero-image.png" alt="Website illustration">
         </div>
     </section>
-<section class="trusted-customers">
-<p>OUR TRUSTED CUSTOMERS</p>
 
-    <div class="customer-logos">
-        <span>Company One</span>
-        <span>Company Two</span>
-        <span>Company Three</span>
-        <span>Company Four</span>
-        <span>Company Five</span>
-    </div>
-
-</section>
-<section class="features">
-    <div class="features-heading">
-        <p class="section-label">FEATURES</p>
-        <h2>We have Amazing<span>Service.</span></h2>
-        <p>
-            Our service is designed to make your experience 
-            easy, simple, and enjoyable. 
-        </p>
-    </div>
-    <div class="features-grid">
-        <div class="feature">
-            <h3>24/7 Support</h3>
-            <p> Our support team is available whenever you need help</p>
+    <!-- TRUSTED CUSTOMERS -->
+    <section class="trusted-customers">
+        <p>OUR TRUSTED CUSTOMERS</p>
+        <div class="customer-logos">
+        <img src="images/customer-logos.png" alt="Customer logos">
         </div>
-        <div class="feature">
-            <h3>Customizable</h3>
-           <p>Customize templates to match your needs</p> 
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features" id="about">
+
+        <div class="features-heading">
+            <p class="section-label">FEATURES</p>
+
+            <h2>We Have Amazing <span>Service.</span></h2>
+
+            <p>
+                Our service is designed to make your experience
+                easy, simple, and enjoyable.
+            </p>
         </div>
 
-        <div class="feature">
-            <h3>Reliable</h3>
-            <p>You can count on our service to work smoothly.</p>
+        <div class="features-grid">
+
+            <div class="feature">
+                <div class="feature-row">
+                    <figure class="feature__img--wrapper">
+                        <img src="./shield-icon.daefe14b320b14fbd9cbd18908ac93ec.svg" class="feature__img">
+                    </figure>
+                    <h3>Secure</h3>
+                    <p>Your information is protected with reliable security features.</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+    <img src="images/support-icon.svg" alt="Support">
+</div>
+                <h3>24/7 Support</h3>
+                <p>Our support team is available whenever you need help.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+    <img src="images/customize-icon.svg" alt="Customizable">
+</div>
+                <h3>Customizable</h3>
+                <p>Customize templates to match your needs.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+    <img src="images/reliable-icon.svg" alt="Reliable">
+</div>
+                <h3>Reliable</h3>
+                <p>You can count on our service to work smoothly.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+    <img src="images/fast-icon.svg" alt="Fast">
+</div>
+                <h3>Fast</h3>
+                <p>Our templates are designed for speed and performance.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">
+    <img src="images/easy-icon.svg" alt="Easy">
+</div>
+                <h3>Easy</h3>
+                <p>Our templates are simple to understand and use.</p>
+            </div>
+
         </div>
-        <div class="feature">
-            <h3>Fast</h3>
-            <p>Our templates are designed for speed and performance.</p>
+    </section>
+
+    <!-- QUALITY WORK SECTION -->
+    <section class="quality">
+
+        <div class="quality-content">
+            <p class="section-label">QUALITY WORK</p>
+
+            <h2>Designed & Developed by Professionals.</h2>
+
+            <p>
+                Our templates are carefully designed to provide
+                beautiful layouts, simple customization, and
+                excellent performance.
+            </p>
+
+            <a href="#pricing" class="signup-button">Learn More</a>
         </div>
-        <div class="features">
-            <h3>Easy</h3>
-            <p>Our templates are simple to understand and use.</p>
+
+        <div class="quality-image">
+            <img src="images/quality-image.png" alt="Quality website design">
         </div>
-    </div>
-</section>
+
+    </section>
+
+    <!-- STEPS SECTION -->
+    <section class="steps">
+
+        <div class="steps-image">
+            <img src="images/steps-image.png" alt="Getting started illustration">
+        </div>
+
+        <div class="steps-content">
+            <p class="section-label">STEPS</p>
+
+            <h2>Easy to Get Started.</h2>
+
+            <div class="step">
+                <span>01</span>
+                <div>
+                    <h3>Register</h3>
+                    <p>Create an account with us using Google or Facebook.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span>02</span>
+                <div>
+                    <h3>Download</h3>
+                    <p>Browse and download the template that you like.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <span>03</span>
+                <div>
+                    <h3>Run</h3>
+                    <p>Follow the instructions to set up and customize your template.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- VALUES SECTION -->
+    <section class="values">
+
+        <div class="values-heading">
+            <p class="section-label">VALUES</p>
+
+            <h2>We Always Abide by Our <span>Principles.</span></h2>
+
+            <p>
+                We believe in providing excellent service and
+                creating a positive experience for everyone.
+            </p>
+        </div>
+
+        <div class="values-grid">
+
+            <div class="value">
+                <div class="value-icon">
+                    <img src="images/affordable-icon.svg" alt="Affordable">
+                </div>
+                <h3>Affordable</h3>
+                <p>
+                    We offer great quality and value at prices
+                    that work for everyone.
+                </p>
+                <a href="#pricing">Learn More</a>
+            </div>
+
+            <div class="value">
+                <div class="value-icon">
+                    <img src="images/professionalism-icon.svg" alt="Professionalism">
+                </div>
+                <h3>Professionalism</h3>
+                <p>
+                    We are committed to providing professional
+                    service and excellent results.
+                </p>
+                <a href="#contact">Learn More</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing" id="pricing">
+
+        <div class="pricing-heading">
+            <p class="section-label">PRICING</p>
+
+            <h2>Reasonable & Flexible <span>Plans.</span></h2>
+
+            <p>
+                Choose the plan that works best for your needs.
+                We offer options for everyone.
+            </p>
+        </div>
+
+        <div class="pricing-grid">
+
+            <div class="price-card">
+                <h3>PERSONAL</h3>
+                <h2>$17.99</h2>
+                <p class="plan-duration">MONTHLY</p>
+
+                <div class="price-divider"></div>
+
+                <h4>For Individuals</h4>
+
+                <p>30 Templates</p>
+                <p>7 Landing Pages</p>
+                <p>12 Internal Pages</p>
+                <p>Basic Assistance</p>
+
+                <a href="#signup" class="price-button">BUY NOW</a>
+            </div>
+
+            <div class="price-card featured-price">
+                <h3>BUSINESS</h3>
+                <h2>$37.99</h2>
+                <p class="plan-duration">MONTHLY</p>
+
+                <div class="price-divider"></div>
+
+                <h4>For Small Businesses</h4>
+
+                <p>60 Templates</p>
+                <p>15 Landing Pages</p>
+                <p>25 Internal Pages</p>
+                <p>Priority Assistance</p>
+
+                <a href="#signup" class="price-button">BUY NOW</a>
+            </div>
+
+            <div class="price-card">
+                <h3>ENTERPRISE</h3>
+                <h2>$57.99</h2>
+                <p class="plan-duration">MONTHLY</p>
+
+                <div class="price-divider"></div>
+
+                <h4>For Large Companies</h4>
+
+                <p>90 Templates</p>
+                <p>20 Landing Pages</p>
+                <p>40 Internal Pages</p>
+                <p>Premium Assistance</p>
+
+                <a href="#signup" class="price-button">BUY NOW</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section class="testimonial" id="blog">
+
+        <div class="testimonial-image">
+           <img src="images/testimonial-image.png" alt="Customer testimonial">
+        </div>
+
+        <div class="testimonial-content">
+            <p class="section-label">TESTIMONIALS</p>
+
+            <h2>Our Clients Love Us.</h2>
+
+            <div class="stars">★★★★★</div>
+
+            <h3>Amazing User Experience</h3>
+
+            <p>
+                This service made everything so much easier.
+                The templates are beautiful, easy to use,
+                and simple to customize. I would definitely
+                recommend it to others!
+            </p>
+
+            <div class="customer">
+                <div class="customer-avatar">JD</div>
+
+                <div>
+                    <h4>John Doe</h4>
+                    <p>Happy Customer</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- CALL TO ACTION SECTION -->
+    <section class="cta" id="signup">
+
+        <h2>Developers all over the world are happily using Treact.</h2>
+
+        <div class="cta-buttons">
+            <a href="#pricing" class="cta-primary">Get Started</a>
+            <a href="#contact" class="cta-secondary">Contact Us</a>
+        </div>
+
+    </section>
+
 </main>
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <div class="footer-grid">
+
+        <div class="footer-column">
+            <h3>MAIN</h3>
+            <a href="#about">Blog</a>
+            <a href="#about">FAQs</a>
+            <a href="#about">Support</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>PRODUCT</h3>
+            <a href="#pricing">Log In</a>
+            <a href="#signup">Personal</a>
+            <a href="#pricing">Business</a>
+            <a href="#pricing">Team</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>PRESS</h3>
+            <a href="#contact">Press</a>
+            <a href="#contact">Media</a>
+            <a href="#contact">Events</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>TEAM</h3>
+            <a href="#about">Careers</a>
+            <a href="#about">Founders</a>
+            <a href="#about">Culture</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>LEGAL</h3>
+            <a href="#contact">Privacy</a>
+            <a href="#contact">Terms</a>
+            <a href="#contact">Disclaimer</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <div class="footer-logo">
+            <span>T</span> Treact
+        </div>
+
+        <p>© 2026 Treact. All Rights Reserved.</p>
+
+        <div class="social-links">
+            <a href="#contact">f</a>
+            <a href="#contact">X</a>
+            <a href="#contact">in</a>
+        </div>
+
+    </div>
+
+</footer>
+
 </body>
-</html>   
+</html>
