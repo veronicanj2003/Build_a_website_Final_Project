@@ -350,59 +350,56 @@ a {
 /* VALUES SECTION */
 
 .values {
+    display: flex;
+    align-items: center;
+    gap: 40px;
     max-width: 1200px;
     margin: 0 auto;
     padding: 80px 40px;
 }
 
+.values-content {
+    width: 50%;
+}
+
 .values-heading {
-    text-align: center;
-    max-width: 650px;
-    margin: 0 auto 50px;
+    text-align: left;
 }
 
 .values-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 40px;
-}
-
-.value {
-    padding: 30px;
-    border: 1px solid #e2e8f0;
-    border-radius: 10px;
-}
-
-.value-icon {
-    font-size: 30px;
-    color: blue;
-}
-
-.value h3 {
-    font-size: 22px;
-    color: #243e63;
-}
-
-.value p {
-    color: #7c8ba1;
-    line-height: 1.6;
-}
-
-.value a {
-    display: inline-block;
-    margin-top: 10px;
-    color: blue;
-    font-weight: bold;
-}
-.value-icon img {
-    width: 36px;
-    height: 36px;
-    object-fit: contain;
+    gap: 24px;
+    margin-bottom: 32px;
 }
 
 .values-image {
-    width: 100%;
+    width: 50%;
     max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+.value {
+    border: none;
+    padding: 0;
+}
+
+.value a {
+    display: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .values {
+        flex-direction: column;
+    }
+
+    .values-content,
+    .values-image {
+        width: 100%;
+    }
 }
 
 /* PRICING SECTION */
