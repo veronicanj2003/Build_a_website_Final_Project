@@ -394,7 +394,16 @@ a {
     color: blue;
     font-weight: bold;
 }
+.value-icon img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
 
+.values-image {
+    width: 100%;
+    max-width: 500px;
+}
 
 /* PRICING SECTION */
 
@@ -799,4 +808,50 @@ footer {
         grid-template-columns: 1fr 1fr;
     }
 
+}
+
+.values {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.values-content {
+    width: 50%;
+}
+
+.values-heading {
+    text-align: left;
+}
+
+.values-image {
+    width: 50%;
+    height: auto;
+}
+
+.value {
+    border: none;
+    padding: 0;
+}
+
+.value a {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .values {
+        flex-direction: column;
+    }
+
+    .values-content,
+    .values-image {
+        width: 100%;
+    }
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 32px;
 }
