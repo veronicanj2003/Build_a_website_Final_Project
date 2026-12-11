@@ -169,10 +169,11 @@ a {
     flex-wrap: wrap;
 }
 
-.customer-logos span {
-    font-size: 22px;
-    font-weight: bold;
-    color: #a0aec0;
+.customer-logos img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
 }
 
 
@@ -233,9 +234,18 @@ a {
 }
 
 .feature-icon {
-    font-size: 30px;
-    color: blue;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     margin-bottom: 15px;
+}
+
+.feature-icon img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
 }
 
 .feature h3 {
@@ -526,15 +536,10 @@ a {
 }
 
 .customer-avatar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: blue;
-    color: white;
     width: 50px;
     height: 50px;
     border-radius: 50%;
-    font-weight: bold;
+    object-fit: cover;
 }
 
 .customer h4 {
